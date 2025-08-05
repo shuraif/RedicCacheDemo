@@ -1,0 +1,16 @@
+spring:
+  data:
+    redis:
+      host: localhost  # or 127.0.0.1
+      port: 6379       # default Redis port
+      password:        # leave empty if no password set
+      timeout: 60000ms
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          min-idle: 0
+
+
+server:
+    port: 8085
